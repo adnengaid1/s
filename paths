@@ -10,10 +10,13 @@
 /wp-apxupx.php?apx=upx
 /1ppy.php
 /tmp/vuln.php
+/wp-includes/wp-class.ph
+/wso112233.php
 /tmp_images/alfacgiapi/perl.alfa
 /tuco.php
 /u.php
 /unix.php
+/wp-content/shell20211028.php
 /up.php
 /upel.php
 /upload.php
@@ -23,3 +26,6 @@
 /ups.php
 /wp-content/plugins/pwnd/pwnd.php
 /wp-content/plugins/pwnd-1/pwnd.php
+/xl2023.php
+/simple-backdoor.php
+/wp-content/uploads/ws.php
