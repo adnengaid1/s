@@ -214,4 +214,7 @@
 /wp-sigunq.php
 /cloud.php
 /wp-hudbud.php
-/wordpressdb.php'/hayo.php'/ioxi-rex.php
+/wordpressdb.php
+/hayo.php
+/ioxi-rex.php
+
